@@ -6,3 +6,4 @@
 
 ## Todo
 * [Test Cases](https://github.com/quie87/1dv610_Assignment2/wiki/Test-Cases-for-Todo)
+* UseCases (There is none at this point).
