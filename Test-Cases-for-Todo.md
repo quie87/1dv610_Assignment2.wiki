@@ -1,4 +1,4 @@
-### TC 1.1 Add Todo
+## TC 1.1 Add Todo
 
 Main scenario: A user succeeds to Add/Create a new Todo
 Preconditions: A user is logged in.
@@ -9,12 +9,13 @@ Preconditions: A user is logged in.
 Expected result:
 Below the form a headline reads ”Current Todos”. As a list item ”Shopping” should now appear beneath it with a ”Delete” button next to it.
 
-TC 1.2 Add Todo failes
+## TC 1.2 Add Todo failes
+
 2.1 Press the ”Add” button with a bland field.
 
 Expected result: A message should appear above the input field that reads ”Pls enter something Todo”.
 
-### TC2 Delete Todo
+## TC2 Delete Todo
 
 Main scenario: A user succeeds to delete a Todo
 
